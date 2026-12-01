@@ -30,6 +30,17 @@ I'm building my foundation in **SQL**, **Linux**, and **computer networking** th
 | **Linux & systems** | Working in Ubuntu and learning how processes communicate |
 | **Computer networks** | Inspecting Ethernet frames and packet captures in Wireshark |
 
+### `education`
+
+> **Élève-ingénieur**, Data Science & Artificial Intelligence
+> École Nationale des Sciences Appliquées de Fès (ENSA Fès)
+
+### `certificates`
+
+| Certificate | Issuer | Issued | Skill |
+| --- | --- | --- | --- |
+| **Introduction to Python** | DataCamp | Nov 2026 | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) |
+
 ### `connect`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/adam-aouragh/)
