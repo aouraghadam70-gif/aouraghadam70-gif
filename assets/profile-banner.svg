@@ -1,27 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
   <title id="title">Adam Aouragh — Data science, databases, and systems</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#101c35"/>
-      <stop offset="1" stop-color="#071323"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0a0f1a"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" x="12" y="20">
-      <path d="M 40 0 H 0 V 40" fill="none" stroke="#213b50" stroke-width="1"/>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56e2c6"/>
+      <stop offset="1" stop-color="#6594f1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#1b2636" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="1198" height="358" rx="26" fill="url(#background)" stroke="#29455b" stroke-width="2"/>
-  <rect x="746" y="42" width="403" height="276" rx="16" fill="url(#grid)" stroke="#274055"/>
-  <path d="M 779 247 H 835 L 871 184 H 930 L 966 210 H 1023 L 1068 118 H 1116" fill="none" stroke="#56e2c6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 779 262 H 868 L 910 236 H 968 L 1003 258 H 1055 L 1092 217 H 1116" fill="none" stroke="#6594f1" stroke-width="3" stroke-linecap="round"/>
-  <g fill="#0b192a" stroke="#56e2c6" stroke-width="4">
-    <circle cx="835" cy="247" r="7"/>
-    <circle cx="871" cy="184" r="7"/>
-    <circle cx="1023" cy="210" r="7"/>
-    <circle cx="1068" cy="118" r="7"/>
+
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#bg)" stroke="#263447" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#grid)" opacity="0.6"/>
+  <rect x="1" y="1" width="1198" height="4" fill="url(#glow)"/>
+
+  <!-- terminal window -->
+  <rect x="700" y="62" width="440" height="236" rx="12" fill="#0b111b" stroke="#2b3a4f" stroke-width="1.5"/>
+  <circle cx="724" cy="84" r="6" fill="#ff5f57"/>
+  <circle cx="744" cy="84" r="6" fill="#febc2e"/>
+  <circle cx="764" cy="84" r="6" fill="#28c840"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17">
+    <text x="728" y="130" fill="#56e2c6">adam@ubuntu:~$</text>
+    <text x="896" y="130" fill="#c9d4e5">whoami</text>
+    <text x="728" y="162" fill="#8b9bb4">Student, ENSA Fès (ENSAF)</text>
+    <text x="728" y="202" fill="#56e2c6">sql&gt;</text>
+    <text x="766" y="202" fill="#c9d4e5">SELECT</text>
+    <text x="842" y="202" fill="#6594f1">skill</text>
+    <text x="900" y="202" fill="#c9d4e5">FROM</text>
+    <text x="948" y="202" fill="#6594f1">foundations</text>
+    <text x="728" y="232" fill="#c9d4e5">WHERE</text>
+    <text x="790" y="232" fill="#6594f1">focus</text>
+    <text x="846" y="232" fill="#c9d4e5">IN</text>
+    <text x="874" y="232" fill="#8b9bb4">('data science');</text>
+    <text x="728" y="272" fill="#56e2c6">adam@ubuntu:~$</text>
+    <rect x="896" y="256" width="10" height="20" fill="#56e2c6"/>
   </g>
-  <rect x="66" y="99" width="48" height="5" rx="2.5" fill="#56e2c6"/>
-  <g font-family="Verdana, DejaVu Sans, sans-serif">
-    <text x="62" y="191" font-size="73" font-weight="bold" fill="#f2f7ff">Adam Aouragh</text>
-    <text x="66" y="247" font-size="30" fill="#a6e9de">Data science · Databases · Systems</text>
+
+  <!-- name -->
+  <rect x="64" y="96" width="56" height="4" rx="2" fill="url(#glow)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="186" font-size="72" font-weight="700" fill="#f0f6fc">Adam Aouragh</text>
+    <text x="64" y="240" font-size="28" fill="#56e2c6">Data science · Databases · Systems</text>
+    <text x="64" y="282" font-size="20" fill="#8b9bb4">Engineering student building SQL, Linux and networking skills</text>
   </g>
 </svg>
